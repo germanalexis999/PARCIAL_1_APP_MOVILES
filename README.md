@@ -99,6 +99,50 @@ Escanea el código QR desde **Expo Go** para abrir la aplicación en tu disposit
 npm test
 ```
 
+### Ejecución de Tests
+```text
+PS C:\Users\germa\Desktop\expo-apps-moviles\PARCIAL_1_APP_MOVILES> npm test -- --verbose
+
+> parcial_app_movil@1.0.0 test
+> jest --verbose
+
+ PASS  src/__tests__/calculations.test.js
+  Pruebas unitarias de cálculos (calculations.js)
+    √ calculateTotalCost suma correctamente el producto de cantidad * precio de una lista de elementos (3 ms)
+    √ calculateTotalCost calcula correctamente subtotales con decimales
+    √ calculateTotalCost convierte valores tipo string a numéricos correctamente
+    √ calculateTotalCost retorna 0 cuando la lista está vacía o es nula
+
+ PASS  src/__tests__/productStore.test.js
+  productStore (Zustand)
+    √ agrega un producto con foto, ubicación y contacto (5 ms)
+    √ actualiza y elimina un producto (1 ms)
+
+ PASS  src/__tests__/permissions.test.js
+  permisos
+    √ normaliza estados de permiso (131 ms)
+    √ permiso concedido devuelve ubicación (1 ms)
+    √ permiso denegado muestra mensaje y no obtiene ubicación (1 ms)
+    √ selecciona un contacto con la API nueva de expo-contacts
+    √ crea un evento en calendario con expo-calendar/legacy (2 ms)
+
+ PASS  src/__tests__/ProductItem.test.js (8.042 s)
+  Pruebas del componente ProductItem
+    √ Renderiza el componente ProductItem y muestra la información del producto (2207 ms)
+    √ Renderiza el componente ProductItem con datos de prueba y simula presionar el botón de eliminar, verificando que la función onDelete sea invocada (3 ms)
+
+ PASS  src/__tests__/CustomButton.test.js (8.081 s)
+  Pruebas del componente CustomButton
+    √ Renderiza el componente CustomButton y verifica que el texto provisto como prop se muestre correctamente (2249 ms)
+    √ Invoca la función onPress al presionar el botón (1 ms)
+
+Test Suites: 5 passed, 5 total
+Tests:       15 passed, 15 total
+Snapshots:   0 total
+Time:        9.272 s
+Ran all test suites.
+```
+
 ---
 
 ## Punto Extra: IA Aplicada al Desarrollo
